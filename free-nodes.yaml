@@ -15,18 +15,60 @@ dns:
   - 8.8.8.8
 proxies:
 - cipher: aes-256-gcm
-  name: JP-196
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
+  name: SG-040
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
   type: ss
 - cipher: aes-256-gcm
-  name: JP-032
+  name: JP-214
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- name: JP-469
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- cipher: aes-256-gcm
+  name: HK-210
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- cipher: aes-256-gcm
+  name: SG-039
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: SG-038
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- cipher: aes-256-gcm
+  name: SG-037
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-035
   password: '123456'
   port: 5555
-  server: 8.216.17.189
+  server: 8.209.249.190
   type: ss
-- name: KR-193
+- cipher: aes-256-gcm
+  name: JP-021
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- name: KR-009
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -36,112 +78,66 @@ proxies:
   ws-opts:
     path: /
 - cipher: aes-256-gcm
-  name: SG-037
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: aes-256-gcm
-  name: HK-014
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-198
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-036
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-035
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-039
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-038
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-023
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-022
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-- cipher: aes-256-gcm
   name: JP-027
   password: '123456'
   port: 5555
-  server: 8.216.14.94
+  server: 8.216.9.42
   type: ss
+- name: KR-286
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  port: 443
+  server: 43.200.1.210
+  servername: 43.200.1.210
+  tls: true
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  name: JP-021
+  name: JP-025
   password: '123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: JP-031
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-016
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-026
+  name: JP-213
   password: '123456'
   port: 5555
   server: 8.216.9.217
   type: ss
 - cipher: aes-256-gcm
-  name: JP-024
+  name: JP-020
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-028
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-022
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-031
   password: '123456'
   port: 5555
   server: 8.216.6.223
   type: ss
 - cipher: aes-256-gcm
-  name: JP-194
+  name: JP-026
   password: '123456'
   port: 5555
-  server: 8.209.245.25
+  server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
-  name: JP-029
+  name: JP-023
   password: '123456'
   port: 5555
-  server: 47.74.18.249
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-028
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
+  server: 8.216.14.14
   type: ss
 - name: WARP-JP
   type: wireguard
@@ -220,47 +216,45 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - JP-196
-  - JP-032
-  - KR-193
-  - SG-037
-  - HK-014
-  - JP-198
-  - SG-036
-  - SG-035
+  - SG-040
+  - JP-214
+  - JP-469
+  - HK-210
   - SG-039
   - SG-038
-  - JP-023
-  - JP-022
-  - JP-027
+  - SG-037
+  - JP-035
   - JP-021
-  - JP-031
-  - JP-016
-  - JP-026
-  - JP-024
-  - JP-194
-  - JP-029
+  - KR-009
+  - JP-027
+  - KR-286
+  - JP-025
+  - JP-213
+  - JP-020
   - JP-028
+  - JP-022
+  - JP-031
+  - JP-026
+  - JP-023
 - name: 日本优选
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - JP-196
-  - JP-032
-  - JP-198
-  - JP-023
-  - JP-022
-  - JP-027
+  - JP-214
+  - JP-469
+  - JP-035
   - JP-021
-  - JP-031
-  - JP-016
-  - JP-026
-  - JP-024
-  - JP-194
-  - JP-029
+  - JP-027
+  - JP-025
+  - JP-213
+  - JP-020
   - JP-028
+  - JP-022
+  - JP-031
+  - JP-026
+  - JP-023
 - name: WARP优选
   type: fallback
   url: https://cp.cloudflare.com/generate_204
