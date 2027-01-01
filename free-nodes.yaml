@@ -15,79 +15,94 @@ dns:
   - 8.8.8.8
 proxies:
 - cipher: aes-256-gcm
-  name: SG-039
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-028
+  name: JP-036
   password: '123456'
   port: 5555
-  server: 8.216.18.170
+  server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
-  name: JP-024
+  name: JP-031
   password: '123456'
   port: 5555
-  server: 8.216.18.189
+  server: 8.216.15.30
   type: ss
 - cipher: aes-256-gcm
-  name: HK-210
+  name: JP-032
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-038
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-040
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-021
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-022
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: HK-020
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
+- name: KR-206
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 - cipher: aes-256-gcm
-  name: SG-038
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
+  name: JP-024
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
-  name: SG-040
+  name: JP-035
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+- cipher: aes-256-gcm
+  name: SG-044
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: aes-256-gcm
-  name: SG-037
+  name: SG-042
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 91.124.168.9
+  server: 158.173.142.9
   type: ss
-- alpn:
-  - networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: SG-317
-  port: 443
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: JP-229
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
+  type: ss
   udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- name: JP-453
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-- alterId: 0
-  cipher: auto
-  name: SG-449
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: SG-011
+- name: SG-017
   network: ws
   port: 45119
   server: 138.2.102.168
@@ -98,57 +113,50 @@ proxies:
     headers:
       Host: 138.2.102.168
     path: /
+- name: JP-211
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
 - cipher: aes-256-gcm
-  name: JP-211
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
+  name: SG-041
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
   type: ss
-- name: HK-003
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: SG-464
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: JP-033
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-021
+  name: JP-209
   password: '123456'
   port: 5555
-  server: 8.216.14.14
+  server: 8.209.249.190
   type: ss
-- name: KR-009
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: HK-324
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
   type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- cipher: aes-256-gcm
-  name: JP-030
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-023
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: HK-002
-  network: tcp
+  name: HK-369
   port: 8443
   reality-opts:
     public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
@@ -160,16 +168,84 @@ proxies:
   udp: true
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
 - cipher: aes-256-gcm
-  name: JP-031
+  name: JP-029
   password: '123456'
   port: 5555
-  server: 47.74.17.125
+  server: 8.216.18.189
+  type: ss
+- name: SG-478
+  password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  type: socks5
+  username: usereb7d
+- cipher: aes-256-gcm
+  name: JP-028
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: JP-032
+  name: JP-025
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: JP-173
+  network: ws
+  port: 80
+  server: 8.211.163.140
+  skip-cert-verify: true
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- cipher: aes-256-gcm
+  name: JP-037
   password: '123456'
   port: 5555
   server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-034
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+- name: HK-472
+  password: '123'
+  port: 8888
+  server: 47.243.225.10
+  type: socks5
+  username: '123'
+- cipher: aes-256-gcm
+  name: JP-023
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-223
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-030
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-026
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
   type: ss
 - name: WARP-JP
   type: wireguard
@@ -248,43 +324,67 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - SG-039
-  - JP-028
-  - JP-024
-  - HK-210
-  - SG-038
-  - SG-040
-  - SG-037
-  - SG-317
-  - JP-453
-  - SG-449
-  - SG-011
-  - JP-211
-  - HK-003
-  - JP-033
-  - JP-021
-  - KR-009
-  - JP-030
-  - JP-023
-  - HK-002
+  - JP-036
   - JP-031
   - JP-032
+  - JP-038
+  - JP-040
+  - JP-021
+  - JP-022
+  - HK-020
+  - KR-206
+  - JP-024
+  - JP-035
+  - SG-044
+  - SG-042
+  - JP-229
+  - SG-017
+  - JP-211
+  - SG-041
+  - SG-464
+  - JP-209
+  - HK-324
+  - HK-369
+  - JP-029
+  - SG-478
+  - JP-028
+  - JP-025
+  - JP-173
+  - JP-037
+  - JP-034
+  - HK-472
+  - JP-023
+  - JP-223
+  - JP-030
+  - JP-026
 - name: 日本优选
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - JP-028
-  - JP-024
-  - JP-453
-  - JP-211
-  - JP-033
-  - JP-021
-  - JP-030
-  - JP-023
+  - JP-036
   - JP-031
   - JP-032
+  - JP-038
+  - JP-040
+  - JP-021
+  - JP-022
+  - JP-024
+  - JP-035
+  - JP-229
+  - JP-211
+  - JP-209
+  - JP-029
+  - JP-028
+  - JP-025
+  - JP-173
+  - JP-037
+  - JP-034
+  - JP-023
+  - JP-223
+  - JP-030
+  - JP-026
 - name: WARP优选
   type: fallback
   url: https://cp.cloudflare.com/generate_204
